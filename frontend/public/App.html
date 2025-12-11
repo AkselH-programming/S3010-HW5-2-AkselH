@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fullstack TODO + User Manager</title>
+
+  <!-- Materialize (same as your old project) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css"
+  />
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="center-align">User & Task Manager</h1>
+
+    <!-- USER INPUT -->
+    <h4>Users</h4>
+    <div class="row">
+      <div class="input-field col s4">
+        <input id="usernameInput" type="text" placeholder="Username" />
+      </div>
+      <div class="input-field col s4">
+        <input id="emailInput" type="email" placeholder="Email" />
+      </div>
+      <div class="input-field col s3">
+        <input id="passwordInput" type="password" placeholder="Password" />
+      </div>
+      <div class="col s1 center-align">
+        <button id="addUserButton" class="btn waves-effect waves-light">
+          Add
+        </button>
+      </div>
+    </div>
+
+    <!-- Where users will be listed -->
+    <ul id="userList" class="collection"></ul>
+
+    <hr />
+
+    <!-- TASK INPUT -->
+    <h4>Tasks</h4>
+    <div class="row">
+      <div class="input-field col s10">
+        <input id="todoInput" type="text" placeholder="Add new task..." />
+      </div>
+      <div class="col s2 center-align">
+        <button id="addButton" class="btn waves-effect waves-light">
+          Add
+        </button>
+      </div>
+    </div>
+
+    <!-- Where tasks will be listed -->
+    <ul id="taskList" class="collection"></ul>
+
+    <p id="taskStats" class="center-align"></p>
+  </div>
+</body>
+</html>

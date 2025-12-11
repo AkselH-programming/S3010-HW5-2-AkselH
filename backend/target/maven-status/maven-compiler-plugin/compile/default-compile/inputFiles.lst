@@ -1,0 +1,10 @@
+/Users/akselhernandez/Desktop/cs3010-hw5-2/backend/src/main/java/com/fullstack/backend/BackendApplication.java
+/Users/akselhernandez/Desktop/cs3010-hw5-2/backend/src/main/java/com/fullstack/backend/config/WebConfig.java
+/Users/akselhernandez/Desktop/cs3010-hw5-2/backend/src/main/java/com/fullstack/backend/controller/TaskController.java
+/Users/akselhernandez/Desktop/cs3010-hw5-2/backend/src/main/java/com/fullstack/backend/controller/UserController.java
+/Users/akselhernandez/Desktop/cs3010-hw5-2/backend/src/main/java/com/fullstack/backend/model/Task.java
+/Users/akselhernandez/Desktop/cs3010-hw5-2/backend/src/main/java/com/fullstack/backend/model/User.java
+/Users/akselhernandez/Desktop/cs3010-hw5-2/backend/src/main/java/com/fullstack/backend/repository/TaskRepository.java
+/Users/akselhernandez/Desktop/cs3010-hw5-2/backend/src/main/java/com/fullstack/backend/repository/UserRepository.java
+/Users/akselhernandez/Desktop/cs3010-hw5-2/backend/src/main/java/com/fullstack/backend/service/TaskService.java
+/Users/akselhernandez/Desktop/cs3010-hw5-2/backend/src/main/java/com/fullstack/backend/service/UserService.java

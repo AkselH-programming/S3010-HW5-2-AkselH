@@ -1,0 +1,11 @@
+com/fullstack/backend/config/WebConfig$1.class
+com/fullstack/backend/BackendApplication.class
+com/fullstack/backend/model/User.class
+com/fullstack/backend/service/TaskService.class
+com/fullstack/backend/controller/UserController.class
+com/fullstack/backend/service/UserService.class
+com/fullstack/backend/controller/TaskController.class
+com/fullstack/backend/model/Task.class
+com/fullstack/backend/repository/TaskRepository.class
+com/fullstack/backend/repository/UserRepository.class
+com/fullstack/backend/config/WebConfig.class
